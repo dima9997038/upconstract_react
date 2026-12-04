@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.db62923b.css",
-    "main.js": "/static/js/main.729fee08.js",
+    "main.js": "/static/js/main.b6525aa3.js",
     "static/js/453.aa8a69d7.chunk.js": "/static/js/453.aa8a69d7.chunk.js",
     "static/media/audit2023.pdf": "/static/media/audit2023.2d825fe4169c43b3a732.pdf",
     "static/media/information01.01.2025.pdf": "/static/media/information01.01.2025.b55525d5a735d9993d0c.pdf",
@@ -14,6 +14,7 @@
     "static/media/audit2019.pdf": "/static/media/audit2019.cf6a02dffed9a2486168.pdf",
     "static/media/news2.pdf": "/static/media/news2.93adf40ccf5c19b3ca6a.pdf",
     "static/media/img.png": "/static/media/img.25375dd69ef19b0cf909.png",
+    "static/media/budexpo.pdf": "/static/media/budexpo.b4ddf4a3ed0ea779bfcf.pdf",
     "static/media/news1.pdf": "/static/media/news1.8f5cc345f29f14ac60aa.pdf",
     "static/media/droblenie.jpg": "/static/media/droblenie.b5cd0348aa5601bd3fcc.jpg",
     "static/media/zavodRails.jpg": "/static/media/zavodRails.b2308a6e013e04df012a.jpg",
@@ -48,11 +49,11 @@
     "static/media/women.jpg": "/static/media/women.42b7d2b8db0d3f5f493d.jpg",
     "index.html": "/index.html",
     "main.db62923b.css.map": "/static/css/main.db62923b.css.map",
-    "main.729fee08.js.map": "/static/js/main.729fee08.js.map",
+    "main.b6525aa3.js.map": "/static/js/main.b6525aa3.js.map",
     "453.aa8a69d7.chunk.js.map": "/static/js/453.aa8a69d7.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.db62923b.css",
-    "static/js/main.729fee08.js"
+    "static/js/main.b6525aa3.js"
   ]
 }
